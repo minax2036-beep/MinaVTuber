@@ -115,7 +115,7 @@ function updateTracking(result) {
   const shapes = result.faceBlendshapes?.[0]?.categories ?? [];
   const score = name => shapes.find(item => item.categoryName === name)?.score ?? 0;
   const blink = (score("eyeBlinkLeft") + score("eyeBlinkRight")) / 2;
-  const mouth = score("jawOpen);
+  const mouth = score("jawOpen");
   target = {
     x: (center.x - .5) * -2 * sensitivity,
     y: (center.y - .48) * 2 * sensitivity,
